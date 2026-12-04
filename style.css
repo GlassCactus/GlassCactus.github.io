@@ -97,6 +97,16 @@ h3 { font-size: clamp(30px, 4vw, 48px); line-height: .98; letter-spacing: -.05em
 footer { background: var(--teal); color: var(--paper); padding: 28px 7.5%; display: flex; align-items: center; justify-content: space-between; }
 footer .wordmark-mark { color: var(--gold); }
 footer span { color: rgba(245,242,233,.65); }
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  font: 11px 'DM Mono', monospace;
+  letter-spacing: .12em;
+}
+
+
 @media (max-width: 760px) {
   .site-header { height: 70px; padding: 0 6%; }
   nav { gap: 14px; } nav a { font-size: 9px; }
@@ -114,3 +124,14 @@ footer span { color: rgba(245,242,233,.65); }
   footer span { order: 3; width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; } }
+
+@media (max-width: 760px) {
+  .site-header {
+    height: auto;
+    padding-top: 18px;
+    padding-bottom: 18px;
+    flex-direction: column;
+    gap: 14px;
+  }
+  nav { flex-wrap: wrap; justify-content: center; }
+}
