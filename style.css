@@ -135,3 +135,10 @@ footer span { color: rgba(245,242,233,.65); }
   }
   nav { flex-wrap: wrap; justify-content: center; }
 }
+
+@media (min-width: 761px) {
+  .site-header, .hero, .work-section, footer {
+    padding-left: max(7.5%, calc((100% - 1100px) / 2));
+    padding-right: max(7.5%, calc((100% - 1100px) / 2));
+  }
+}
