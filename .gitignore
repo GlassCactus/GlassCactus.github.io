@@ -1,0 +1,10 @@
+
+# Visual Studio workspace files
+.vs/
+
+# Visual Studio Code workspace files
+.vscode/
+
+# Windows files
+Thumbs.db
+Desktop.ini
