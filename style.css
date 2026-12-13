@@ -412,3 +412,20 @@ footer a:hover {
         max-width: 420px;
     }
 }
+
+/* Status badges on publication entries */
+.status {
+    display: inline-block;
+    margin-right: 8px;
+    padding: 1px 8px;
+    background: var(--gold);
+    color: var(--ink);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .06em;
+}
+
+    .status.preprint {
+        background: var(--teal);
+        color: var(--paper);
+    }
