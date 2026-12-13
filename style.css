@@ -259,30 +259,6 @@ h2 {
     transform: rotate(58deg);
 }
 
-.art-leaf {
-    position: absolute;
-    background: var(--olive);
-    border-radius: 100% 0 100% 0;
-    z-index: 2;
-}
-
-.leaf-one {
-    width: 34%;
-    height: 13%;
-    top: 22%;
-    left: 10%;
-    transform: rotate(35deg);
-}
-
-.leaf-two {
-    width: 40%;
-    height: 15%;
-    bottom: 17%;
-    right: 7%;
-    transform: rotate(205deg);
-    background: #6b803d;
-}
-
 /* Sections */
 .band {
     background: var(--sand);
