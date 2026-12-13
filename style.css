@@ -382,3 +382,33 @@ footer a:hover {
     .back:hover {
         color: var(--orange);
     }
+
+/* Preview media (picture, gif or video) beside an entry */
+.entries li:has(> .entry-media) {
+    display: grid;
+    grid-template-columns: 1fr 280px;
+    gap: 8px 28px;
+    align-items: start;
+}
+
+.entry-media {
+    margin: 0;
+}
+
+    .entry-media img,
+    .entry-media video {
+        display: block;
+        width: 100%;
+        height: auto; /* whole image shows, no cropping */
+        border: 1px solid rgba(23,75,76,.2);
+    }
+
+@media (max-width: 760px) {
+    .entries li:has(> .entry-media) {
+        grid-template-columns: 1fr;
+    }
+
+    .entry-media {
+        max-width: 420px;
+    }
+}

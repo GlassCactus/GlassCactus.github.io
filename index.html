@@ -24,38 +24,93 @@
             <div class="hero-copy">
                 <p class="eyebrow">COMPUTER GRAPHICS · RESEARCH · SIMULATIONS</p>
                 <h1>Austin H <em>Kim</em></h1>
-                <p class="intro">Hi! My small obsession with Origami led me to pursue a Masters in Computing at the University of Utah where I'm currently working with Dr. Jenny Lin. 
-                Currently my work and interests lie under fiber rendering/simulations, volumetric spectral path tracing, and origami.</p>
+                <p class="intro">
+                    Hi and welcome!! I'm Austin H Kim and I'm currently pursuing a Masters in Computing at the University of Utah where I'm working with Dr. Jenny Lin in fiber rendering and simulations.
+                    Alongside my research and work in fibers I've done some personal projects with volumetric spectral path tracing and origami...I really try to fit in origami wherever I can...yeah origami.
+                </p>
                 <div class="buttons">
                     <a class="button" href="projects.html">See my projects</a>
                     <a class="button ghost" href="about.html">About me</a>
                 </div>
             </div>
-            <!-- To use a photo instead: <div class="hero-art"><img src="images/hero.jpg" alt="Describe it"></div> -->
             <div class="hero-art">
-                <img src="images/headshot.jpg" alt="Photo of Me!!">
+                <img src="images/headshot.jpg" alt="Photo of Austin H Kim">
             </div>
-            </div
         </section>
 
         <section class="band">
             <div class="page-width">
                 <p class="eyebrow">LATELY</p>
-                <p class="lately"><time datetime="2026-12-06">3 Dec 2026</time> — Decided to continue my Opal renderer after the competition! Looks much better now. </p>
+                <p class="lately"><time datetime="2026-12-12">12 Dec 2026</time> — Included out of plane deformations to ArtakhaV2 since a new project I've been working on required it.</p>
+                <p class="lately"><time datetime="2026-12-03">3 Dec 2026</time> — Even though TRC was over I still REALLY wanted to finish this so I fixed it up and now it looks MUCH better.</p>
+                <p class="lately"><time datetime="2026-12-01">1 Dec 2026</time> — TRC 2026 concluded. Congratulations to my friend Rushikesh Vidye for completely dominating this year's competition!!</p>
             </div>
         </section>
 
         <section class="page-width section">
-            <p class="eyebrow">SELECTED WORK</p>
-            <h2>Recent <em>projects</em></h2>
+            <p class="eyebrow">PROJECTS</p>
+            <h2>Selected <em>projects</em></h2>
             <ul class="entries">
                 <li>
-                    <p class="tag">COMPETITION · 2026</p>
-                    <h3><a href="trc.html">TRC 2026 Submission</a></h3>
-                    <p>My small deepdive into how opals scatter light</p>
+                    <div class="entry-text">
+                        <p class="tag">Rendering · C++</p>
+                        <h3><a href="https://github.com/GlassCactus/Avohkii-Renderer">Avohkii-Renderer</a></h3>
+                        <p>This is my modular spectral path tracer that was designed and used for the TRC 2025 and 2026.</p>
+                    </div>
+                    <figure class="entry-media"><img src="images/adam.png" alt="The creation of Adam but with an emissive Utah Teapot in between their fingers." loading="lazy"></figure>
+                </li>
+                <li>
+                    <div class="entry-text">
+                        <p class="tag">Project</p>
+                        <!-- when you have a link: <h3><a href="URL">ArtakhaV2</a></h3> -->
+                        <h3>ArtakhaV2</h3>
+                        <p>ArtakhaV2 is a real-time stitch-level knit simulation and rendering system. It constructs stitch meshes, relaxes them under knit-mechanics energy models, and generates procedural yarn geometry by sweeping Catmull-Rom splines into tubular strands using parallel-transport frames.</p>
+                    </div>
+                    <figure class="entry-media"><img src="images/artakhav2-preview.gif" alt="Stockinette relaxing" loading="lazy"></figure>
                 </li>
             </ul>
             <a class="text-link" href="projects.html">All projects</a>
+        </section>
+
+        <section class="band">
+            <div class="page-width section">
+                <p class="eyebrow">PUBLICATIONS · IN PROGRESS</p>
+                <h2>Pending <em>research</em></h2>
+                <ul class="entries">
+                    <li>
+                        <p class="tag">Pending · In preparation for submission to SIGGRAPH 2027</p>
+                        <h3>Knit Capture: Reconstructing Yarn Centerlines from Single Images of Stockinette Fabric</h3>
+                        <p>C. M. Galbraith, Z. Liu, <strong>A. Kim</strong>, J. Lin, C. Yuksel</p>
+                        <p>Recovers the full 3D path of every yarn in a knitted fabric from a single image. Full details once paper is released.</p>
+                    </li>
+                </ul>
+                <a class="text-link" href="publications.html">All publications</a>
+            </div>
+        </section>
+
+        <section class="page-width section">
+            <p class="eyebrow">COMPETITION</p>
+            <h2>Teapot rendering <em>competition</em></h2>
+            <ul class="entries">
+                <li>
+                    <div class="entry-text">
+                        <p class="tag">Utah Teapot Rendering Competition 2025 · Round 1</p>
+                        <h3>Best in Class + Juror's Choice Award</h3>
+                        <p>Awarded for my spectral path tracer in the first round of the revived competition.</p>
+                    </div>
+                    <!-- Preview: uncomment and set your file (picture or gif)
+                    <figure class="entry-media"><img src="images/trc-round1.jpg" alt="Describe the preview" loading="lazy"></figure>
+                    -->
+                </li>
+                <li>
+                    <div class="entry-text">
+                        <p class="tag">Competition · 2026</p>
+                        <h3><a href="trc.html">TRC 2026 Submission</a></h3>
+                        <p>Decided to expand upon my spectral path tracer and include some spectral volumetric rendering with Bragg's scattering. I also just really liked Opals</p>
+                    </div>
+                    <figure class="entry-media"><img src="images/opal.png" alt="Opal" loading="lazy"></figure>
+                </li>
+            </ul>
         </section>
     </main>
 
